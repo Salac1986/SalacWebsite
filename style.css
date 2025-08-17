@@ -1,0 +1,12 @@
+body { margin:0; padding:0; font-family:'Roboto', sans-serif; background:#111; color:#fff; }
+header, section { padding:40px 20px; max-width:900px; margin:auto; }
+header { text-align:center; background:linear-gradient(135deg,#0f0c29,#302b63,#24243e); color:#00f0ff; }
+h1 { font-family:'Orbitron', sans-serif; font-size:2.5em; text-shadow:0 0 10px #00f0ff; margin-bottom:10px; }
+h2 { font-family:'Orbitron', sans-serif; font-size:1.5em; color:#00f0ff; margin-bottom:10px; }
+button { padding:12px 25px; border:none; border-radius:25px; cursor:pointer; background:#00f0ff; color:#111; font-weight:bold; font-family:'Orbitron', sans-serif; box-shadow:0 0 8px #00f0ff; transition:0.3s; }
+button:hover { background:#0056b3; }
+.hero { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; margin-bottom:20px; }
+.hero img { width:150px; height:150px; object-fit:cover; border:3px solid #00f0ff; }
+section { opacity:0; transform:translateY(50px); transition: all 0.8s ease-out; }
+section.visible { opacity:1; transform:translateY(0); }
+.service-card:hover { transform:scale(1.05); box-shadow:0 0 15px #ff00f0; }
